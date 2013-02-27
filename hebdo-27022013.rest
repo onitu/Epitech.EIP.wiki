@@ -96,7 +96,12 @@ f. Points sensibles
 
 ## répartition des taches
 
- * 
+ * Wannes : sécurité et organisation (2.e et 6)
+ * Yannick : serveur U1
+ * Morgan : bdd, nosql
+ * Louis : Clients U1, api, streaming de musique, droits, tomboy...
+ * Alexandre : etude de l'implementation existante du protocole, ce qui est stocké, ce qui est transférer. Par exemple est-ce que les fichiers sont envoyés à travers des protobuf.
+ * Maxime : Liste des fonctionnalités
 
 ## TODO
 
@@ -104,6 +109,8 @@ f. Points sensibles
  * Etudier la stucture de stockage
  * Voir si limitation du client ou du serveur pour la localiation des dossier qui sont sync
  * Vérifier s'il y a une gestion des droits
+
+ * Étudier les alternatives : postgresql, mongodb/couchdb
 
 ## Questions pour la prochaine réunion EIP
 
