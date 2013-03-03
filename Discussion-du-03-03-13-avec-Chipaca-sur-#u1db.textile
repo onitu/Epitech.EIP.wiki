@@ -1,3 +1,18 @@
+Discussion entre Yannick et [Chipaca](http://askubuntu.com/users/711/chipaca) au sujet de l'architecture d'U1, d'U1DB et d'ubuntuone-storage-protocol, sur le chan #u1db.
+
+# Feedback de Yannick
+
+La discussion était assez intéressante, même si je n'étais pas assez prêt. L'écosystème d'U1 est assez vaste, c'est un projet long qui s'est un peu éparpillé.
+
+J'ai commencé cette conversation afin de savoir si nous étions obligé d'utiliser U1DB, la réponse a globalement été "ça dépend de ce que vous voulez faire".
+
+# Log
+
+[19:05:56] <k4nar> hi
+[19:06:33] <k4nar> with a group of students, we would like to implement our own u1 server
+[19:06:52] <k4nar> is u1db the only way to get in, or could we use other database solutions ?
+[19:07:20] <k4nar> i saw that the development of u1db seems to be quite slow this times
+*...*
 [20:18:21] <Chipaca> k4nar: hi
 [20:18:28] <k4nar> hi :)
 [20:18:43] <Chipaca> k4nar: when you say "u1 server", do you mean u1db?
