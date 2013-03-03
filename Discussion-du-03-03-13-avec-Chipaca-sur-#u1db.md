@@ -1,10 +1,12 @@
-Discussion entre Yannick et [Chipaca](http://askubuntu.com/users/711/chipaca) au sujet de l'architecture d'U1, d'U1DB et d'ubuntuone-storage-protocol, sur le chan #u1db.
+Discussion entre Yannick, [Chipaca](http://askubuntu.com/users/711/chipaca) et [Dobey](http://askubuntu.com/users/50737/dobey) au sujet de l'architecture d'U1, d'U1DB et d'ubuntuone-storage-protocol, sur le chan #u1db.
 
 # Feedback de Yannick
 
 La discussion était assez intéressante, même si je n'étais pas assez prêt. L'écosystème d'U1 est assez vaste, c'est un projet long qui s'est un peu éparpillé.
 
-J'ai commencé cette conversation afin de savoir si nous étions obligé d'utiliser U1DB, la réponse a globalement été "ça dépend de ce que vous voulez faire".
+J'ai commencé cette conversation afin de savoir si nous étions obligé d'utiliser U1DB, la réponse a globalement été "ça dépend de ce que vous voulez faire". En fait, pour le moment, U1DB est utilisé pour les playlists music.
+
+U1DB n'est **pas utilisé pour les fichiers stockés**. Je n'ai pas encore bien compris comment les "metadatas" étaient stockées pour le moment.
 
 # Log
 
@@ -69,4 +71,18 @@ J'ai commencé cette conversation afin de savoir si nous étions obligé d'utili
     [20:49:42] <Chipaca> k4nar: also possibly with aquarius
     [20:50:10] <k4nar> i know that Khady have spoken with some canonical devs, but i exactly now with who and of what
     [20:51:02] <k4nar> but he said that our project was interesting, as there is no free implementation of any server
-
+    [21:37:27] <dobey> u1db and file sync are separate systems/servers, and you really wouldn't want to mix the two into one, if you were to implement either (btw, u1db comes with an example server implementation which can be run yourself)
+    [21:40:45] <k4nar> dobey: the u1db system is like the metadatas of the files stored by ubuntuone, right ?
+    [21:41:31] <k4nar> and those metadatas get synced by u1db, while the files by themselves are synced by ubuntuone-storage-protocol
+    [21:42:41] <dobey> k4nar: no. u1db and file sync are completely separate
+    [21:43:12] <k4nar> dobey: ok, thanks you
+    [21:43:27] <dobey> k4nar: there is no 'metadata' of files stored in u1db. u1db is for syncing structured data that would be better represented in a database, than in flat files
+    [21:44:04] <k4nar> ok
+    [21:45:03] <k4nar> dobey: so the file sharing/syncing part of u1 is database-free ?
+    [21:45:48] <k4nar> i thought that a database, and a especially a document oriented one, was used to share the state of all files between nodes
+    [21:45:55] <dobey> as far as the client goes, yes. most data for file sync is transferred via the protobuf protocol (there are a couple things which are done via REST)
+    [21:48:29] <k4nar> ok, that's interesting
+    [21:49:32] <k4nar> dobey: but what part of u1 rely on U1DB if it's not file syncing ?
+    [21:51:08] <dobey> k4nar: musc streaming playlists are stored in u1db on the server. on the client there isn't really anything using it yet. it's still a bit new
+    [21:51:29] <k4nar> ok
+    [21:51:42] <dobey> k4nar: but, as an example. contacts, todo lists, playlists, and such types of data are what u1db is built to store and sync
