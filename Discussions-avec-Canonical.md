@@ -1,1 +1,0 @@
-wiki/Discussion-avec-Canonical
