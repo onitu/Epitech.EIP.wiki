@@ -1,0 +1,56 @@
+[20:18:21] <Chipaca> k4nar: hi
+[20:18:28] <k4nar> hi :)
+[20:18:43] <Chipaca> k4nar: when you say "u1 server", do you mean u1db?
+[20:18:55] <k4nar> Chipaca: nop, ubuntuone
+[20:19:09] <Chipaca> k4nar: ok, what is ubuntuone :)
+[20:19:16] <Chipaca> (it is many things)
+[20:19:25] <Chipaca> (typically, you don't do "many things" with students)
+[20:19:57] <k4nar> well, we want to be fully compliant we the existing clients
+[20:20:41] <k4nar> Khady: could you help me to explain our goals please ?
+[20:22:10] <k4nar> Chipaca: english is not my native language, so it's a bit difficult for me to explain this ;)
+[20:22:28] <Chipaca> k4nar: ok :)
+[20:22:46] <k4nar> but, we would like to provide a solution to create a server compliant with the existings clients
+[20:23:19] <Chipaca> k4nar: well, as I say, u1 is a lot of things
+[20:23:27] <k4nar> like the one used by canonical, which store everything on amazon s3
+[20:23:54] <k4nar> by u1 i mean the storage syncing solution
+[20:23:55] <Chipaca> k4nar: there's files, for which you need to implement a server using ubuntuone-storage-protocol
+[20:24:22] <Chipaca> k4nar: then there's the web and REST interfaces to the files, which are separate
+[20:24:31] <Chipaca> k4nar: the mobile clients talk the REST API
+[20:24:54] <Chipaca> k4nar: the desktop clients talk a mixture of dbus to the local client and REST to the servers
+[20:25:04] <k4nar> okay
+[20:25:23] <Chipaca> k4nar: a place to start would be looking at ubuntuone-storage-protocol and writing a server using that
+[20:25:39] <k4nar> i saw that the web ui is server side, so we won't be compliant with it
+[20:25:57] <k4nar> yes, we started looking at it
+[20:27:05] <k4nar> Chipaca: what are the relation between ubuntuone-storage-protocol  and u1db ?
+[20:27:09] <k4nar> i don't get it
+[20:27:20] <Chipaca> k4nar: none
+[20:28:17] <k4nar> so ubuntuone-storage-protocol is just about the exchange with protobuf, right ?
+[20:31:23] <k4nar> Chipaca: do you know if the development of u1db is still active ?
+[20:31:35] <k4nar> i don't see very much activity on the launchpad :/
+[20:32:08] <Chipaca> k4nar: yes, u-s-p is the protobuf protocol
+[20:32:37] <k4nar> great, i got this right at least ;)
+[20:32:37] <Chipaca> k4nar: it's active in the sense that it is being used; it is also at a development plateau where no new features are planned
+[20:32:47] <k4nar> ok, nice
+[20:33:16] <Chipaca> k4nar: that might change, if it takes off on the phone as we expect it to
+[20:33:56] <k4nar> Chipaca: what might change ?
+[20:34:15] <Chipaca> k4nar: the no-features-planned thing
+[20:34:28] <k4nar> oh, ok
+[20:35:02] <k4nar> so now, it's a reliable solution ?
+[20:40:29] <k4nar> Chipaca: i wonder if, in order to be compliant we the existing clients, we have to use U1DB, or if it would be as much simple to use another storage system
+[20:40:50] <Chipaca> k4nar: again, it depends on what your aim is
+[20:40:50] <k4nar> not that we don't want to use U1DB, but we are looking at every option
+[20:41:13] <Chipaca> k4nar: u1db currently has no user-visible client with significant user base
+[20:41:26] <Chipaca> k4nar: storage does
+[20:41:36] <k4nar> our aim is to provide a way for any user to self-host is U1 files
+[20:43:03] <k4nar> Chipaca: yes, it seems that u1db is still pretty much an internal project
+[20:43:37] <k4nar> but, as we will work with Canonical's technologies, it might not be a problem ;)
+[20:44:46] <k4nar> i'm quite surprised to see that explaining our goal to someone very familiar with the u1 environment is so difficult
+[20:45:00] <k4nar> it's an intersting constatation
+[20:45:24] <k4nar> but we are at the very begining of a two and a half year project
+[20:45:37] <k4nar> so, well, we'll get into it ;)
+[20:49:07] <Chipaca> k4nar: you probably want to talk with lucio at some point
+[20:49:21] <Chipaca> k4nar: he's on UTC-3, and not a morning person
+[20:49:27] <k4nar> ok ;)
+[20:49:42] <Chipaca> k4nar: also possibly with aquarius
+[20:50:10] <k4nar> i know that Khady have spoken with some canonical devs, but i exactly now with who and of what
+[20:51:02] <k4nar> but he said that our project was interesting, as there is no free implementation of any server
