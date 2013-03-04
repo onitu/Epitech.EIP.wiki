@@ -8,3 +8,4 @@ https://wiki.ubuntu.com/UbuntuOne/TechnicalDetails
 
 ## Clients
 - [Headless](https://wiki.ubuntu.com/UbuntuOne/Headless)
+- [FTP](https://one.ubuntu.com/help/faq/how-can-access-my-files-via-ftp-on-ubuntu/)
