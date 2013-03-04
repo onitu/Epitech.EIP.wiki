@@ -14,7 +14,7 @@ Yanick-> Abstraction de "les fichiers sont stockés sur X"
 du CRUD de base permettrais d'ajouter les drivers au fur et à mesure.
 
 Fonctionnement général:
-Client <-- U1 proto --> Routage Server <-- Custom proto --> Home Driver :: File System
+`Client <-- U1 proto --> Routage Server <-- Custom proto --> Home Driver :: File System`
 
 Gestions des accès ? oauth -> résumée par wapi, sera utilisé par les drivers DropBox, etc et par U1
 
@@ -25,9 +25,7 @@ Le choix du driver utilisé est fait par la conf du serveur, mais pourra éventu
 
 Il y a des APIs RESTFul pour à peu près tout sur U1.
 
-=========================================
 = 3 parties: Routeur, HomeDriver, WebUI =
-=========================================
 
 (Après discutions sur le langage:)
 Routeur: Python 3
@@ -36,18 +34,18 @@ WebUI: python ? nodeJS ? go ?
 
 
 Questions internes:
-*Comment repartir le transferts de fichier après le point central ?
-*Quand passe t-on par l'API et quand passe t-on par le protocole ?
+* Comment repartir le transferts de fichier après le point central ?
+* Quand passe t-on par l'API et quand passe t-on par le protocole ?
 
 Reprise du planning:
-*La plus part des trucs sont OK
-*Pour la partie 3 il faudra finir de détailler Mercredi
-*description de la base de donnée ? -> VOID/NOID/HELP/SOS \o/
-*Pour la partie 6. Dev' agile -> définitions des sprints ?
+* La plus part des trucs sont OK
+* Pour la partie 3 il faudra finir de détailler Mercredi
+* description de la base de donnée ? -> VOID/NOID/HELP/SOS \o/
+* Pour la partie 6. Dev' agile -> définitions des sprints ?
 
 Question Réunion EIP:
-*La sécurité doit elle être abordé concernant le processus de développement et/ou concernant la solution développé ?
-*Qu'en est il concernant le financement de la communication ? -> Nom de domaine.
+* La sécurité doit elle être abordé concernant le processus de développement et/ou concernant la solution développé ?
+* Qu'en est il concernant le financement de la communication ? -> Nom de domaine.
 
 Tickets LabEIP:
-*Peut on avoir un git au lieu du svn ?
+* Peut on avoir un git au lieu du svn ?
