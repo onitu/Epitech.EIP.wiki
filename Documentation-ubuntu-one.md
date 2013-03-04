@@ -5,6 +5,7 @@ https://wiki.ubuntu.com/UbuntuOne/TechnicalDetails
 
 ## BDD
 - https://one.ubuntu.com/developer/data/u1db/index
+- Toujours sur u1DB -> http://voices.canonical.com/ubuntuone/2011/12/22/u1db-technical-preview-release-tell-us-what-you-think/
 
 ## Clients
 - [Headless](https://wiki.ubuntu.com/UbuntuOne/Headless)
