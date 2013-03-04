@@ -25,7 +25,7 @@ Le choix du driver utilisé est fait par la conf du serveur, mais pourra éventu
 
 Il y a des APIs RESTFul pour à peu près tout sur U1.
 
-= 3 parties: Routeur, HomeDriver, WebUI =
+## = 3 parties: Routeur, HomeDriver, WebUI =
 
 (Après discutions sur le langage:)
 Routeur: Python 3
