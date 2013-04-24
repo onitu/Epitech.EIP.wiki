@@ -7,6 +7,7 @@ Ayant lieu tous les mercredi soir, à partir de 19h30.
  * [Mercredi 27 février 2013](hebdo-27022013)
  * [Lundi 4 Mars 2013](Lundi-4-Mars-2013)
  * [Mercredi 13 mars 2013](hebdo-13032013)
+ * [Mercredi 24 avril 2013](hebdo-24042013)
  
 ## Réunions labeip
  * [Mercredi 13 février 2013 - 20h50](labeip-13022013)
