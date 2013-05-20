@@ -3,3 +3,6 @@
 * [Un site interactif hyper bien fait](http://pcottle.github.io/learnGitBranching/), avec des exos très très cool. C'est vraiment le must pour expérimenter.
 * [Un exemple de gestion de branche](http://nvie.com/posts/a-successful-git-branching-model/) vraiment pas mal.
 * [Introduction To Git](http://learn.github.com/p/), par github.
+
+## Aller plus loin
+* [git annex](http://www.kickstarter.com/projects/joeyh/git-annex-assistant-like-dropbox-but-with-your-own), pour gérer des gros fichiers binaires.
