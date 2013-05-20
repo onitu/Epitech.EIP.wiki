@@ -1,6 +1,8 @@
 ## Liste
 * Local storage
 * Git, voir git annex
+* dropbox
+* ...
 
 ## Réflexions
 * Comment faire en sorte que ces drivers soient configurables depuis la webui ? Un unique fichier de configuration ?
