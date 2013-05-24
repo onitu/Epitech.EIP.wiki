@@ -8,3 +8,4 @@ Welcome to the Epitech.EIP wiki!
 * [drivers](wiki/drivers)
 * [Python](wiki/Python)
 * [BDD](wiki/bdd)
+* [WebUI](wiki/webui)
