@@ -6,3 +6,4 @@
 
 ## Aller plus loin
 * [git annex](http://www.kickstarter.com/projects/joeyh/git-annex-assistant-like-dropbox-but-with-your-own), pour gérer des gros fichiers binaires.
+* Des [Alias](durdn.com/blog/2012/11/22/must-have-git-aliases-advanced-examples/)
