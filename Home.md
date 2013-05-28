@@ -9,3 +9,4 @@ Welcome to the Epitech.EIP wiki!
 * [Python](wiki/Python)
 * [BDD](wiki/bdd)
 * [WebUI](wiki/webui)
+* [Features](wiki/features)
