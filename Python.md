@@ -2,3 +2,5 @@
 * [Les décorateurs](http://mrcoles.com/blog/3-decorator-examples-and-awesome-python/)
 * [Les context managers et le mot clé with en Python](http://sametmax.com/les-context-managers-et-le-mot-cle-with-en-python/)
 * [Modèle de fichier](http://sametmax.com/nouveau-modele-de-fichier-python/)
+* [Magic methods](http://www.rafekettler.com/magicmethods.html)
+
