@@ -8,3 +8,4 @@
 ##API
 * [apiary](http://apiary.io/)
 * [Why HATOAS](http://fr.slideshare.net/trilancer/why-hateoas-1547275), une préz sur les bonnes pratiques d'une API REST orientées média (comme toutes les bonnes API REST ©)
+* [Plus simple que curl pour tester](https://github.com/jkbr/httpie)
