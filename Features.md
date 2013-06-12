@@ -8,4 +8,4 @@ L'idée c'est que ces fichiers puissent être restorés en cas de fausse manipul
   - Utiliser le même % d'occupation sur chaque drivers.
   - Utiliser en priorité des drivers
   - ...
-* Un système de charge des drivers. Pour télécharger depuis les drivers les moins utilisés.
+  - Un système de charge des drivers. Pour télécharger depuis les drivers les moins utilisés.
