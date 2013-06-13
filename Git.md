@@ -7,6 +7,7 @@
 ### Aller plus loin
 * [git annex](http://www.kickstarter.com/projects/joeyh/git-annex-assistant-like-dropbox-but-with-your-own), pour gérer des gros fichiers binaires.
 * Des [Alias](http://durdn.com/blog/2012/11/22/must-have-git-aliases-advanced-examples/)
+* [Un modèle](http://blog.ninja-squad.com/2013/06/03/branching-with-git/) de gestion possible.
 
 ### Système de branche utilisé
 * [Le système de branche que nous utilisons](http://nvie.com/posts/a-successful-git-branching-model/), qui permet de séparer les différents éléments (release, feature, hotfix…) tout en gardant un historique complet
