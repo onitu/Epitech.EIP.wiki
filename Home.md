@@ -1,12 +1,21 @@
 Welcome to the Epitech.EIP wiki!
 
+## Organisation
 * [Réunions](wiki/R%C3%A9unions)
+* [Compte-rendu des cours de com' Epitech: la soutenance finale & conseils](wiki/Compte-rendu-Cours-de-Com-:-La-soutenance-finale-&-conseils)
+
+## Conception
+### Features
+* [Liste des features](wiki/features)
+
+### Composants
+* [Core](wiki/Core)
+* [WebUI](wiki/webui)
+* [Drivers](wiki/drivers)
+* [BDD](wiki/Bdd)
+
+### Divers
+* [Python](wiki/Python)
+* [Outils (de dev, d'organisation...)](wiki/Outils)
 * [UbuntuOne](wiki/Documentation-ubuntu-one)
 * [Discussions avec Canonical](wiki/Discussion-avec-Canonical)
-* [Compte-rendu des cours de com' Epitech: la soutenance finale & conseils](wiki/Compte-rendu-Cours-de-Com-:-La-soutenance-finale-&-conseils)
-* [Outils (de dev, d'organisation...)](wiki/Outils)
-* [drivers](wiki/drivers)
-* [Python](wiki/Python)
-* [BDD](wiki/bdd)
-* [WebUI](wiki/webui)
-* [Features](wiki/features)
