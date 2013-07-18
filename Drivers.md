@@ -57,6 +57,13 @@ TODO
 * Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
 * Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
 
+#### Amazon Glacier
+TODO
+* [API HTTP](https://www.dropbox.com/developers/core/docs)
+* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
+* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+
+
 ### Services open-sources de stockage généralistes
 #### OwnCloud
 TODO
