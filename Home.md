@@ -5,6 +5,8 @@ Welcome to the Epitech.EIP wiki!
 * [Compte-rendu des cours de com' Epitech: la soutenance finale & conseils](wiki/Compte-rendu-Cours-de-Com-:-La-soutenance-finale-&-conseils)
 
 ## Conception
+[Roadmap](wiki/Roadmap)
+
 ### Features
 * [Liste des features](wiki/features)
 
