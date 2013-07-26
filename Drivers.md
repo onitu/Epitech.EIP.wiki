@@ -27,7 +27,7 @@ Driver indispensable.
 * [API HTTP](http://docs.aws.amazon.com/AmazonS3/latest/API/APIRest.html)
 * Range download : [Oui](http://docs.aws.amazon.com/AmazonS3/latest/API/RESTObjectGET.html#ExampleGetRangeRequestHeaders)
 * Range upload : [Oui](http://docs.aws.amazon.com/AmazonS3/latest/dev/mpuoverview.html)
-* Watching : [Non](http://stackoverflow.com/questions/8674561/get-notified-when-user-uploads-to-an-s3-bucket
+* Watching : [Non](http://stackoverflow.com/questions/8674561/get-notified-when-user-uploads-to-an-s3-bucket)
 
 #### Google Drive
 Driver indispensable.
@@ -44,142 +44,142 @@ Driver utile, mais impossible pour le moment.
 * Watching : N/A
 
 #### Microsoft SkyDrive
-TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+Driver utile.
+* [API HTTP](http://msdn.microsoft.com/fr-fr/library/live/hh243648.aspx)
+* Range download : [Oui](http://msdn.microsoft.com/fr-fr/library/live/hh243648.aspx#resume_download)
+* Range upload : [Oui](http://msdn.microsoft.com/fr-fr/library/live/hh243648.aspx#code-snippet-31)
 * Watching : ?
 
 #### Box
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### Bitcasa
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### Spyderoak
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### Mega
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### Amazon Glacier
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 
 ### Services open-sources de stockage généralistes
 #### UbuntuONE
 TODO
-* [API HTTP](http://google.com)
+* API ?
 * Range download : ?
 * Range upload : ?
 * Watching : ?
 
 #### OwnCloud
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 
 #### CozyCloud
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### SparkleShare
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 ### Services tiers de stockage spécifique
 #### Flickr
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### GrooveShark
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### Google Music
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 ### Protocoles standards d'échanges de fichiers
 #### SSH
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### BitTorrent
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### (S)FTP
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### WebDAV
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 #### Newsgroups
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 
 #### Freenet
 TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
+* API ?
+* Range download : ?
+* Range upload : ?
 * Watching : ?
 
 ## Réflexions
