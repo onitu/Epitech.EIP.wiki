@@ -1,11 +1,18 @@
 ## Liste
 Ci dessous, une liste de tous les drivers qui *pourraient* être pris en charge par Onitu, avec des détails sur leur protocole, des liens vers la doc, etc…
 
+Les informations dont nous avons besoin sont :
+* L'utilité du Driver
+* Le(s) protocole(s)
+* Range download : Est-ce qu'il est possible de télécharger seulement du byte X au byte Y d'un fichier.
+* Range upload : Même chose, mais pour l'upload.
+* Watching : Est-ce qu'il est possible d'être notifié, de quelque façon que ce soit, d'un changement dans les fichiers. Si la solution nécessite une mise en place particulière (exemple : récupérer le hash de tous les fichiers régulièrement), le préciser. Le but est détecter les changements en utilisant le moins de ressources possible.
+
 #### Local storage
 Driver indispensable.
-* Range download : Oui.
-* Range upload : Oui.
-* Watching : Oui.
+* Range download : Oui
+* Range upload : Oui
+* Watching : [Oui](https://github.com/seb-m/pyinotify)
 
 ### Services tiers de stockage généralistes
 #### Dropbox
@@ -13,30 +20,30 @@ Driver indispensable.
 * [API HTTP](https://www.dropbox.com/developers/core/docs)
 * Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
 * Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
-* Watching : ?
+* Watching : [Oui](https://www.dropbox.com/developers/core/docs#delta)
 
 #### Amazon S3
 Driver indispensable.
 * [API HTTP](http://docs.aws.amazon.com/AmazonS3/latest/API/APIRest.html)
 * Range download : [Oui](http://docs.aws.amazon.com/AmazonS3/latest/API/RESTObjectGET.html#ExampleGetRangeRequestHeaders)
 * Range upload : [Oui](http://docs.aws.amazon.com/AmazonS3/latest/dev/mpuoverview.html)
-* Watching : ?
+* Watching : [Non](http://stackoverflow.com/questions/8674561/get-notified-when-user-uploads-to-an-s3-bucket
 
 #### Google Drive
 Driver indispensable.
 * [API HTTP](https://developers.google.com/drive/v2/reference)
 * Range download : [Oui](https://developers.google.com/drive/manage-downloads?hl=en#partial_download)
 * Range upload : [Peut-être](https://developers.google.com/drive/manage-uploads) (à confirmer)
-* Watching : ?
-
-#### Microsoft SkyDrive
-TODO
-* [API HTTP](https://www.dropbox.com/developers/core/docs)
-* Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
-* Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
-* Watching : ?
+* Watching : [Oui](https://developers.google.com/drive/v2/reference/changes/watch)
 
 #### Apple iCloud
+Driver utile, mais impossible pour le moment.
+* Pas d'API publique
+* Range download : N/A
+* Range upload : N/A
+* Watching : N/A
+
+#### Microsoft SkyDrive
 TODO
 * [API HTTP](https://www.dropbox.com/developers/core/docs)
 * Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
