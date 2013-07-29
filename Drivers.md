@@ -51,7 +51,7 @@ Driver utile.
 * Watching : ?
 
 #### Box
-Driver utile.
+Driver utile. Tous les exemples de la documentation sont en cURL.
 * [API HTTP](http://developers.box.com/docs/)
 * Range download : [Peut-être](http://stackoverflow.com/questions/17520385/downloading-3-5-gb-file-from-box-com) (lire la réponse de John Hoerr)
 * Range upload : Peut-être, aucune info
