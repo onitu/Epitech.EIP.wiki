@@ -58,11 +58,11 @@ TODO
 * Watching : ?
 
 #### Bitcasa
-* API: [Bientôt](https://www.bitcasa.com/developers)
 Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc difficilement exploitable.
-* Range download : ?
-* Range upload : ?
-* Watching : ?
+* API: [Bientôt](https://www.bitcasa.com/developers)
+* Range download : N/A
+* Range upload : N/A
+* Watching : N/A
 
 #### Spyderoak
 TODO
