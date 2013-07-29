@@ -51,11 +51,11 @@ Driver utile.
 * Watching : ?
 
 #### Box
-TODO
-* API ?
-* Range download : ?
-* Range upload : ?
-* Watching : ?
+Driver utile.
+* [API HTTP](http://developers.box.com/docs/)
+* Range download : [Peut-être](http://stackoverflow.com/questions/17520385/downloading-3-5-gb-file-from-box-com) (lire la réponse de John Hoerr)
+* Range upload : Peut-être, aucune info
+* Watching : [Oui](http://developers.box.com/docs/#events)
 
 #### Bitcasa
 Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc difficilement exploitable.
