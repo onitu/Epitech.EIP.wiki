@@ -58,8 +58,8 @@ TODO
 * Watching : ?
 
 #### Bitcasa
-TODO
-* API ?
+* API: [Bientôt](https://www.bitcasa.com/developers)
+Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc difficilement exploitable.
 * Range download : ?
 * Range upload : ?
 * Watching : ?
