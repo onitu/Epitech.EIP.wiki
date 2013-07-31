@@ -13,3 +13,9 @@ La Roadmap est encore à l'état de proposition est reste sujette à une refonte
 
 ## Dates
 TODO : Identifier les dates du LabEIP (cf Gantt), et prévoir la release des versions.
+
+- Fin aout
+- Début décembre
+- Fin janvier
+- Fin mars
+- Début juillet
