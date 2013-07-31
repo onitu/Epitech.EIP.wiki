@@ -81,9 +81,11 @@ Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc di
 * Range upload : N/A
 * Watching : N/A
 
-#### Spyderoak
-TODO
-* API ?
+#### Spideroak
+Spideroak est un concurrent de Dropbox mettant l'accent sur la sécurité des données («zero knowledge»).
+* Intérêt: 3/5
+* Faisabilité: 4/5
+* [API HTTP](https://spideroak.com/faq/questions/37/how_do_i_use_the_spideroak_web_api/)
 * Range download : ?
 * Range upload : ?
 * Watching : ?
