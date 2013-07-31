@@ -141,7 +141,7 @@ TODO
 * Watching : ?
 
 ### Protocoles standards d'échanges de fichiers
-#### SSH
+#### SSH (SFTP, SCP)
 TODO
 * API ?
 * Range download : ?
@@ -155,19 +155,19 @@ TODO
 * Range upload : ?
 * Watching : ?
 
-#### (S)FTP
-Utile, FTP est un standard très utilisé et simple à mettre en place.
+#### FTP
+Utile, FTP est un standard très utilisé et simple à mettre en place. Le protocole est standard, mais peut quand même varier d'un serveur à l'autre.
 * Bibliothèque standard python : [ftplib](http://docs.python.org/2/library/ftplib.html)
 * Range download : [Oui](http://docs.python.org/2/library/ftplib.html#ftplib.FTP.transfercmd), à condition que le serveur le supporte
 * Range upload : [Oui](http://docs.python.org/2/library/ftplib.html#ftplib.FTP.transfercmd), à condition que le serveur le supporte
 * Watching : Non. Possibilité de monitoring.
 
 #### WebDAV
-TODO
-* API ?
-* Range download : ?
-* Range upload : ?
-* Watching : ?
+Protocole remplaçant plus ou moins FTP, simple à mettre en place. C'est un standard mais les serveurs semblent l'implémenter de façons assez différentes…
+* Extension d'HTTP
+* Range download : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634(v=exchg.65).aspx), à condition que le serveur le supporte
+* Range upload : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634(v=exchg.65).aspx), à condition que le serveur le supporte.
+* Watching : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa143117(v=exchg.65).aspx), à approfondir, est-ce que beaucoup de serveurs le supporte ?
 
 #### Newsgroups
 TODO
