@@ -184,9 +184,9 @@ Protocole remplaçant plus ou moins FTP, simple à mettre en place. C'est un sta
 * Intérêt: 5/5
 * Faisabilité: 4/5
 * Extension d'HTTP
-* Range download : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634(v=exchg.65).aspx), à condition que le serveur le supporte
-* Range upload : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634(v=exchg.65).aspx), à condition que le serveur le supporte.
-* Watching : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa143117(v=exchg.65).aspx), à approfondir, est-ce que beaucoup de serveurs le supporte ?
+* Range download : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634.aspx), à condition que le serveur le supporte
+* Range upload : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634.aspx), à condition que le serveur le supporte.
+* Watching : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa143117.aspx), à approfondir, est-ce que beaucoup de serveurs le supporte ?
 
 #### Newsgroups
 TODO
