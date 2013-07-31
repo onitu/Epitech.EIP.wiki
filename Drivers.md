@@ -156,11 +156,11 @@ TODO
 * Watching : ?
 
 #### (S)FTP
-TODO
-* API ?
-* Range download : ?
-* Range upload : ?
-* Watching : ?
+Utile, FTP est un standard très utilisé et simple à mettre en place.
+* Bibliothèque standard python : [ftplib](http://docs.python.org/2/library/ftplib.html)
+* Range download : [Oui](http://docs.python.org/2/library/ftplib.html#ftplib.FTP.transfercmd), à condition que le serveur le supporte
+* Range upload : [Oui](http://docs.python.org/2/library/ftplib.html#ftplib.FTP.transfercmd), à condition que le serveur le supporte
+* Watching : Non. Possibilité de monitoring.
 
 #### WebDAV
 TODO
