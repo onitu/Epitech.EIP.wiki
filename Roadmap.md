@@ -4,6 +4,7 @@ La première version (0.x) est la version expérimentale, qui devrait durer jusq
 
 La Roadmap est encore à l'état de proposition est reste sujette à une refonte majeure.
 
+- 0.01 : un protocole de communication drivers <-> referee
 - 0.1 : POC. Seulement quelques drivers (Local et Dropbox certainement), un Referee qui synchronise soit tout soit rien du tout.
 - 0.2 : Plus de drivers, dont notamment un driver "client", avec les contraintes liées.
 - 0.3 : Interface WEB basique.
