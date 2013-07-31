@@ -10,13 +10,17 @@ Les informations dont nous avons besoin sont :
 
 #### Local storage
 Driver indispensable.
+* Intérêt: 5/5
+* Faisabilité: 5/5
 * Range download : Oui
 * Range upload : Oui
 * Watching : [Oui](https://github.com/seb-m/pyinotify)
 
 ### Services tiers de stockage généralistes
 #### Dropbox
-Driver indispensable.
+Dropbox est la solution de stockage en ligne de référence, et la plus utilisée.
+* Intérêt: 5/5
+* Faisabilité: 5/5
 * [API HTTP](https://www.dropbox.com/developers/core/docs)
 * Range download : [Oui](https://www.dropbox.com/developers/core/docs#files-GET)
 * Range upload : [Peut-être](https://www.dropbox.com/developers/core/docs#chunked-upload) (à confirmer)
@@ -24,13 +28,17 @@ Driver indispensable.
 
 #### Amazon S3
 Driver indispensable.
+* Intérêt: 5/5
+* Faisabilité: 3/5
 * [API HTTP](http://docs.aws.amazon.com/AmazonS3/latest/API/APIRest.html)
 * Range download : [Oui](http://docs.aws.amazon.com/AmazonS3/latest/API/RESTObjectGET.html#ExampleGetRangeRequestHeaders)
 * Range upload : [Oui](http://docs.aws.amazon.com/AmazonS3/latest/dev/mpuoverview.html)
 * Watching : [Non](http://stackoverflow.com/questions/8674561/get-notified-when-user-uploads-to-an-s3-bucket)
 
 #### Google Drive
-Driver indispensable.
+Google Drive n'est pas très utilisé, mais énormément de monde possède un compte (sans même le savoir)
+* Intérêt: 5/5
+* Faisabilité: 5/5
 * [API HTTP](https://developers.google.com/drive/v2/reference)
 * Range download : [Oui](https://developers.google.com/drive/manage-downloads?hl=en#partial_download)
 * Range upload : [Peut-être](https://developers.google.com/drive/manage-uploads) (à confirmer)
@@ -38,29 +46,36 @@ Driver indispensable.
 
 #### Apple iCloud
 Driver utile, mais impossible pour le moment.
+* Intérêt: 3/5
+* Faisabilité: 1/5
 * Pas d'API publique
 * Range download : N/A
 * Range upload : N/A
 * Watching : N/A
 
 #### Microsoft SkyDrive
-Driver utile.
+Avec Windows 8, SkyDrive est utilisé par beaucoup de monde, mais pas forcément notre cible.
+* Intérêt: 3/5
+* Faisabilité: 5/5
 * [API HTTP](http://msdn.microsoft.com/fr-fr/library/live/hh243648.aspx)
 * Range download : [Oui](http://msdn.microsoft.com/fr-fr/library/live/hh243648.aspx#resume_download)
 * Range upload : [Oui](http://msdn.microsoft.com/fr-fr/library/live/hh243648.aspx#code-snippet-31)
 * Watching : ?
 
 #### Box
-Driver utile.
-Utilise OAuth 2.
-Tous les exemples de la documentation sont en cURL.
+Box est une alternative à Dropbox plus orientée professionnels et un peu plus chère.
+* Intérêt: 3/5
+* Faisabilité: 5/5
 * [API HTTP](http://developers.box.com/docs/)
 * Range download : [Oui](http://stackoverflow.com/questions/17520385/downloading-3-5-gb-file-from-box-com#answer-17530175)
 * Range upload : [Oui](http://developers.box.com/docs/#files-upload-a-file)
 * Watching : [Oui](http://developers.box.com/docs/#events)
 
 #### Bitcasa
+Bitcasa propose un stockage illimité peu cher, il pourrait donc être très intéressant.
 Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc difficilement exploitable.
+* Intérêt: 4/5
+* Faisabilité: 0/5
 * API: [Bientôt](https://www.bitcasa.com/developers)
 * Range download : N/A
 * Range upload : N/A
@@ -157,6 +172,8 @@ TODO
 
 #### FTP
 Utile, FTP est un standard très utilisé et simple à mettre en place. Le protocole est standard, mais peut quand même varier d'un serveur à l'autre.
+* Intérêt: 5/5
+* Faisabilité: 4/5
 * Bibliothèque standard python : [ftplib](http://docs.python.org/2/library/ftplib.html)
 * Range download : [Oui](http://docs.python.org/2/library/ftplib.html#ftplib.FTP.transfercmd), à condition que le serveur le supporte
 * Range upload : [Oui](http://docs.python.org/2/library/ftplib.html#ftplib.FTP.transfercmd), à condition que le serveur le supporte
@@ -164,6 +181,8 @@ Utile, FTP est un standard très utilisé et simple à mettre en place. Le proto
 
 #### WebDAV
 Protocole remplaçant plus ou moins FTP, simple à mettre en place. C'est un standard mais les serveurs semblent l'implémenter de façons assez différentes…
+* Intérêt: 5/5
+* Faisabilité: 4/5
 * Extension d'HTTP
 * Range download : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634(v=exchg.65).aspx), à condition que le serveur le supporte
 * Range upload : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634(v=exchg.65).aspx), à condition que le serveur le supporte.
