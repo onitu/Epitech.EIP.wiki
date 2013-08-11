@@ -12,11 +12,18 @@ Il existe de nombreuses manières de sérialiser un message. Il nous faut donc l
 
 ### Protocoles peu adaptés
 * À l'arrache -> Créer un protocole très bête. Demande un peu de travail, n'est pas forcément optimum. Des gens plus intelligents ont déjà fait des protocoles mieux.
-* JSON -> Très facile, et flexible, supportée nativement par PyZMQ. Les messages ne sont pas du tout optimum, mais le temps de sérialisation/dé-sérialisation est assez court. 
+* JSON -> Très facile, et flexible, supportée nativement par PyZMQ, mail les messages ne sont pas du tout optimum, ni les temps de sérialisation/dé-sérialisation. 
 * pickle -> Natif python, peut entraîner de grosses failles de sécurité. À éviter.
-* Protobuf -> Messages optimisés, temps acceptables (mais pas optimum…), mais dépendance assez lourde. Pas de support de Python 3. À éviter.
+
 
 ### Protocoles intéressants
+* Protobuf -> Messages optimisés, temps très bons, mais besoin de définir un protocole manuellement et de générer du code boilerplate. Pas de support de Python 3 pour le moment.
+* Thift -> Même chose que Protobuf, mais par Facebook, supporté par Apache.
 * [MessagePack](http://msgpack.org/) -> Semble très intéressant. Du JSON, mais avec des messages beaucoup plus optimisés.
 * [Blosc](http://blosc.pytables.org/trac) -> Un système ultra-rapide, sensé être plus rapide qu'un memcpy. Très intéressant, à regarder.
 * JSON + [compression](http://docs.python.org/2/library/zlib.html#zlib) -> Peut-être la meilleure solution, il faudrait faire des benchs.
+
+## Ressources
+Beaucoup de gens ont comparé différentes méthodes.
+
+* http://fr.slideshare.net/IgorAnishchenko/pb-vs-thrift-vs-avro
