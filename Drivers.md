@@ -104,6 +104,12 @@ TODO
 * Range upload : ?
 * Watching : ?
 
+#### HubiC
+Cf : http://sebsauvage.net/links/?P4vW6g
+TODO
+* Range download : ?
+* Range upload : ?
+* Watching : ?
 
 ### Services open-sources de stockage généralistes
 #### UbuntuONE
