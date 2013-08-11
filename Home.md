@@ -16,6 +16,7 @@ Welcome to the Epitech.EIP wiki!
 * [WebUI](wiki/webui)
 * [Drivers](wiki/drivers)
 * [BDD](wiki/Bdd)
+* [Messages](wiki/Messages)
 
 ### Divers
 * [Python](wiki/Python)
