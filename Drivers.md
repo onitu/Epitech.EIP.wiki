@@ -112,12 +112,13 @@ TODO
 * Watching : ?
 
 ### Services open-sources de stockage généralistes
-#### UbuntuONE
-TODO
-* API ?
-* Range download : ?
-* Range upload : ?
-* Watching : ?
+#### UbuntuONE — [voir le driver écrit par Pando](https://github.com/onitu/playground/tree/master/ubuntuone)
+Le service de cloud d'Ubuntu. Permet de stocker musique, contacts et fichiers, mais pour le moment seule la partie fichiers nous intéresse.
+Le client officiel est open source, pas le serveur. Une contrainte est que pour le moment, seul le serveur de Canonical est utilisable pour tester (corollaire: les clients ne permettent pas de se connecter à autre chose).
+* [API](https://edge.one.ubuntu.com/developer/files/store_files/cloud)
+* Range download : Oui
+* Range upload : À confirmer (en cours de test)
+* Watching : À confirmer (en cours de test)
 
 #### OwnCloud
 TODO
