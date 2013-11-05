@@ -111,6 +111,10 @@ TODO
 * Range upload : ?
 * Watching : ?
 
+#### Bittorent Sync
+cf : http://www.bittorrent.com/intl/fr/sync/developers/api
+TODO
+
 ### Services open-sources de stockage généralistes
 #### UbuntuONE — [voir le driver écrit par Pando](https://github.com/onitu/playground/tree/master/ubuntuone)
 Le service de cloud d'Ubuntu. Permet de stocker musique, contacts et fichiers, mais pour le moment seule la partie fichiers nous intéresse.
@@ -195,7 +199,7 @@ Protocole remplaçant plus ou moins FTP, simple à mettre en place. C'est un sta
 * Extension d'HTTP
 * Range download : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634.aspx), à condition que le serveur le supporte
 * Range upload : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa123634.aspx), à condition que le serveur le supporte.
-* Watching : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa143117.aspx), à approfondir, est-ce que beaucoup de serveurs le supporte ?
+* Watching : [Oui](http://msdn.microsoft.com/en-us/library/exchange/aa143117.aspx), à approfondir, est-ce que beaucoup de serveurs le supportent ?
 
 #### Newsgroups
 TODO
