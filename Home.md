@@ -23,3 +23,4 @@ Welcome to the Epitech.EIP wiki!
 * [Outils (de dev, d'organisation...)](wiki/Outils)
 * [UbuntuOne](wiki/Documentation-ubuntu-one)
 * [Discussions avec Canonical](wiki/Discussion-avec-Canonical)
+* [Tests unitaires et fonctionnels](wiki/Tests)
