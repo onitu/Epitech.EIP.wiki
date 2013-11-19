@@ -76,10 +76,10 @@ Bitcasa propose un stockage illimité peu cher, il pourrait donc être très int
 Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc difficilement exploitable.
 * Intérêt: 4/5
 * Faisabilité: 0/5
-* API: [Bientôt](https://www.bitcasa.com/developers)
-* Range download : N/A
-* Range upload : N/A
-* Watching : N/A
+* API: ttps://developer.bitcasa.com/docs/api
+* Range download : [Oui](https://developer.bitcasa.com/docs/api#PublicAPIDesignSpec-AcceptedHeaders)
+* Range upload : [Oui](https://developer.bitcasa.com/docs/api#PublicAPIDesignSpec-UploadFile) (via a multipart form)
+* Watching : Non
 
 #### Spideroak
 Spideroak est un concurrent de Dropbox mettant l'accent sur la sécurité des données («zero knowledge»).
