@@ -75,7 +75,7 @@ Box est une alternative à Dropbox plus orientée professionnels et un peu plus 
 Bitcasa propose un stockage illimité peu cher, il pourrait donc être très intéressant.
 Le protocole semble fermé, pas de client Linux ni d'API pour le moment, donc difficilement exploitable.
 * Intérêt: 4/5
-* Faisabilité: 0/5
+* Faisabilité: 4/5
 * API: ttps://developer.bitcasa.com/docs/api
 * Range download : [Oui](https://developer.bitcasa.com/docs/api#PublicAPIDesignSpec-AcceptedHeaders)
 * Range upload : [Oui](https://developer.bitcasa.com/docs/api#PublicAPIDesignSpec-UploadFile) (via a multipart form)
