@@ -42,6 +42,11 @@ Pour le moment nous ne savons pas exactement ce que nous allons utiliser. Plusie
 
 ### Tests communs
 
+- Crée le fichier s'il n'existe pas
+- Peut mettre à jour un fichier
+- Peut mettre à jour un fichier avec un contenu plus petit
+- Crée les répertoires s'ils n'existent pas
+
 ### Local Storage
 
 ### Dropbox
