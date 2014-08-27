@@ -19,6 +19,7 @@ Ayant lieu tous les mercredi soir, à partir de 19h30.
  * [Mardi 5 août 2014](hebdo-05082014)
  * [Mardi 12 août 2014](hebdo-12082014)
  * [Mardi 19 août 2014](hebdo-19082014)
+ * [Mardi 26 août 2014](hebdo-26082014)
 
 ## Réunions labeip
  * [Mercredi 13 février 2013 - 20h50](labeip-13022013)
