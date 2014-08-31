@@ -7,6 +7,7 @@ Welcome to the Epitech.EIP wiki!
 ## Conception
 * [Roadmap](wiki/Roadmap)
 * [Lexique](wiki/lexique)
+* [Folders](wiki/folders)
 
 ### Features
 * [Liste des features](wiki/features)
