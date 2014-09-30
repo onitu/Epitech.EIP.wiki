@@ -23,6 +23,7 @@ Ayant lieu tous les mercredi soir, à partir de 19h30.
  * [Mardi 9 septembre 2014](hebdo09092014)
  * [Mardi 16 septembre 2014](hebdo16092014)
  * [Mardi 23 septembre 2014](hebdo23092014)
+ * [Mardi 30 septembre 2014](hebdo30092014)
 
 
 ## Réunions labeip
