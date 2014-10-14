@@ -17,3 +17,6 @@
 
 ### Yannick
 * 7 novembre
+
+### Alexandre
+* 8, 9, 16, 27, 28, 29, 30 Novembre
