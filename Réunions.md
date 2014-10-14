@@ -13,7 +13,7 @@ Ayant lieu tous les mercredi soir, à partir de 19h30.
  * [Mercredi 29 mai 2013](hebdo-29052013)
  * [Mercredi 5 juin 2013](hebdo-05062013)
  * [Mercredi 12 juin 2013](hebdo-12062013)
- * [Mardi 15 juin 2014](Mardi-15-Juin-2014)
+ * [Mardi 15 juillet 2014](Mardi-15-Juillet-2014)
  * [Lundi 21 juillet 2014](Lundi-21-Juillet)
  * [Mardi 29 juillet 2014](hebdo-29072014)
  * [Mardi 5 août 2014](hebdo-05082014)
