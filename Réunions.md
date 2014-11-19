@@ -29,6 +29,7 @@ Ayant lieu tous les mercredi soir, à partir de 19h30.
  * [Mardi 21 octobre 2014](hebdo211014)
  * [Mardi 04 novembre 2014](hebdo041114)
  * [Mardi 11 novembre 2014](hebdo111114)
+ * [Mardi 18 novembre 2014](hebdo181114)
 
 ## Réunions labeip
  * [Mercredi 13 février 2013 - 20h50](labeip-13022013)
