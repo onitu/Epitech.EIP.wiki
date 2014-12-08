@@ -4,7 +4,7 @@
 
 ### Timothée
 
-5, 6, 7 Décembre
+5, 6, 7, 22, 23, 24, 25, 26, 27 Décembre
 
 ### Maxime
 
